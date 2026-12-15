@@ -200,6 +200,7 @@ Both provide evidence relevant to RSI. Establishing **recursive** improvement al
 
 | Date | Resource | Evaluation focus | Links |
 |---|---|---|---|
+| 2026-10-15, paper | **SciΠvot** | Principal-investigator judgment at 248 pivotal moments drawn from 26 real research projects in six disciplines; four of five frontier models score below chance. | [Paper](https://arxiv.org/abs/2610.21082) · [Code](https://github.com/AutoResearch-Factory/SciPIvot) · [Data](https://huggingface.co/datasets/sun1245/SciPIvot) |
 | 2026-09-17, paper | **EdgeBench** | The SoL-Pi paper's 51-task evaluation of agent performance and token efficiency; compare task outcomes and cost under the same model settings. | [Paper](https://arxiv.org/abs/2609.20519) · [Project](https://nvlabs.github.io/SoL-Pi/) |
 | 2026-09-01, project | **PPTBench (Einsia)** | Reconstructing 500 scientific diagrams as editable PowerPoint slides; evaluates semantic fidelity, native editability, and visual structure. | [Website & tasks](https://lab.einsia.ai/pptbench/) |
 | 2026-08-26, project | **RSI-Exam** | Improving methods from weak baselines across 88 tasks in six domains, then testing on hidden data; includes AI memory/harness tasks alongside scientific and professional tasks. | [Website](https://rsi-exam.ai/) · [Code](https://github.com/aiming-lab/RSI-Exam) · [Data](https://huggingface.co/datasets/RSI-Exam/RSI-Exam) |
@@ -281,6 +282,7 @@ Downloadable models associated with self-improvement methods or research-agent s
 | 2026-08-03 | [The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions](https://www.preprints.org/manuscript/202608.0051) | Foundation models, harnesses, data, trainers, and improvement mechanisms. [Companion list](https://github.com/D2I-ai/awesome-recursive-self-improving-agents). |
 | 2026-07-14 | [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) | Persistent improvement of model parameters and operational scaffolds. [Companion list](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents). |
 | 2026-07-08 | [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) | Improvement targets, loop closure, and verification of autonomous research. |
+| 2026-06 | [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://www.researchgate.net/publication/406952713_What%27s_Missing_in_Autonomous_Research_A_Systematization_of_SystemsBenchmarks_and_Verification) | Seven-axis coding of 56 autonomous research systems, including verifier gate scope; few systems block weak results before release. [Project page](https://haizhaoyang.github.io/research/autoresearch-survey.html). |
 
 **🎓 Community:** [ICLR 2026 Workshop: AI with Recursive Self-Improvement](https://recursive-workshop.github.io/) · [Accepted papers](https://recursive-workshop.github.io/papers.html) · [Awesome Open-Ended AI](https://github.com/jennyzzt/awesome-open-ended).
 

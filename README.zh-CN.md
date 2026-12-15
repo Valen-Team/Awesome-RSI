@@ -200,6 +200,7 @@
 
 | 日期 | 资源 | 评测重点 | 链接 |
 |---|---|---|---|
+| 2026-10-15，论文 | **SciΠvot** | 评测科研智能体在关键节点上像 Principal Investigator 一样做判断的能力：248 道题来自真实研究中资深研究者对 LLM 智能体的纠正，覆盖 26 个项目、6 个学科；5 个前沿模型里有 4 个正确率低于随机水平。 | [论文](https://arxiv.org/abs/2610.21082) · [代码](https://github.com/AutoResearch-Factory/SciPIvot) · [数据](https://huggingface.co/datasets/sun1245/SciPIvot) |
 | 2026-09-17，论文 | **EdgeBench** | SoL-Pi 论文使用的 51 项任务评测，考察智能体表现和 token 效率；应在相同模型设置下比较任务结果与开销。 | [论文](https://arxiv.org/abs/2609.20519) · [项目](https://nvlabs.github.io/SoL-Pi/) |
 | 2026-09-01，项目 | **PPTBench (Einsia)** | 将 500 张科学示意图重建为可编辑的 PowerPoint 页面，评测语义保真、原生可编辑性和视觉结构。 | [网站与任务](https://lab.einsia.ai/pptbench/) |
 | 2026-08-26，项目 | **RSI-Exam** | 从较弱基线出发，在六个领域的 88 项任务中改进方法，再用隐藏数据测试；同时包含 AI 记忆、harness、科学和专业任务。 | [网站](https://rsi-exam.ai/) · [代码](https://github.com/aiming-lab/RSI-Exam) · [数据](https://huggingface.co/datasets/RSI-Exam/RSI-Exam) |
@@ -281,6 +282,7 @@
 | 2026-08-03 | [The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions](https://www.preprints.org/manuscript/202608.0051) | 基础模型、harness、数据、训练器和改进机制。[配套列表](https://github.com/D2I-ai/awesome-recursive-self-improving-agents)。 |
 | 2026-07-14 | [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) | 模型参数与运行框架的持续改进。[配套列表](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents)。 |
 | 2026-07-08 | [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) | 改进对象、反馈循环，以及自主研究的验证。 |
+| 2026-06 | [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://www.researchgate.net/publication/406952713_What%27s_Missing_in_Autonomous_Research_A_Systematization_of_SystemsBenchmarks_and_Verification) | 用七条坐标轴系统梳理 56 个自主研究系统；很多系统能生成研究产物，却很少能在发布前挡住薄弱结果。[项目页](https://haizhaoyang.github.io/research/autoresearch-survey.html)。 |
 
 **🎓 社区：** [ICLR 2026 Workshop: AI with Recursive Self-Improvement](https://recursive-workshop.github.io/) · [录用论文](https://recursive-workshop.github.io/papers.html) · [Awesome Open-Ended AI](https://github.com/jennyzzt/awesome-open-ended)。
 
