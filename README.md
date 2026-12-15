@@ -11,7 +11,7 @@ Papers, code, benchmarks, and models for AI systems that retain experience, revi
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Updated](https://img.shields.io/badge/Updated-2026--11--13-2563eb?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--15-2563eb?style=flat-square)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-16a34a?style=flat-square)](#contributing)
 
 [📄 Papers](#papers) · [🛠️ Projects](#projects) · [📊 Benchmarks, Evaluation & Datasets](#benchmarks)
@@ -184,6 +184,7 @@ Both provide evidence relevant to RSI. Establishing **recursive** improvement al
 
 | Date | Resource | Evaluation focus | Links |
 |---|---|---|---|
+| 2026-12-11 | **RSI-Compass** | Extensible containerized evaluation suite of 10 paired base/near tasks across five AI-systems and scientific-discovery families, decoupling inner model/harness research from isolated outer-loop evolution to measure autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. | [Paper](https://arxiv.org/abs/2612.18769) · [Code](https://github.com/hypervolve-ai/rsi-compass) · [Leaderboard](https://hypervolve-ai.github.io/rsi-compass/) · [Data](https://huggingface.co/datasets/hypervolve-ai/rsi-compass-assets) |
 | 2026-12-02 | **Bench-DoReMi** | Repairing 65 faulty image, text and tabular models by editing weights without gradients, while labeled examples, tools and fault disclosure are varied; success is 62% with the fault known and the model runnable, 4% with weights only. | [Paper](https://arxiv.org/abs/2612.04093) · [Code](https://github.com/HeartyHaven/Bench-DoReMi) |
 | 2026-10-09 | **MC-EvoBench** | Minecraft capability chains with world resets, declared transferable artifacts, and matched source-experience controls; the reported agents show no stable transfer from related experience. | [Paper](https://arxiv.org/abs/2610.13829) · [Code & tasks](https://github.com/xzw-ustc/mc-bench-open-source) |
 | 2026-08-20 | **AI4AI-Bench** | Training-algorithm redesign across ten research repositories with four-hour exploration and sealed reruns. | [Paper](https://arxiv.org/abs/2608.20318) · [Code](https://github.com/Einsia/AI4AI-Bench) |

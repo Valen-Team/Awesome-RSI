@@ -11,7 +11,7 @@
 [English](README.md) · 简体中文
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Updated](https://img.shields.io/badge/Updated-2026--11--13-2563eb?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--15-2563eb?style=flat-square)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-16a34a?style=flat-square)](#contributing)
 
 [📄 论文](#papers) · [🛠️ 项目](#projects) · [📊 基准、评测与数据集](#benchmarks)
@@ -184,6 +184,7 @@
 
 | 日期 | 资源 | 评测重点 | 链接 |
 |---|---|---|---|
+| 2026-12-11 | **RSI-Compass** | 可扩展的容器化评测框架，包含五个 AI 系统与科学发现任务族共 10 项成对的基础/近迁移任务，将内层模型或 harness 研究循环与隔离的外层演化循环解耦，在防泄漏控制下分层评测自主研究、自我改进与递归自我改进。 | [论文](https://arxiv.org/abs/2612.18769) · [代码](https://github.com/hypervolve-ai/rsi-compass) · [排行榜](https://hypervolve-ai.github.io/rsi-compass/) · [数据](https://huggingface.co/datasets/hypervolve-ai/rsi-compass-assets) |
 | 2026-12-02 | **Bench-DoReMi** | 在不用梯度的条件下修改权重，修复 65 个有故障的图像、文本和表格模型，同时改变标注样例、工具和故障说明；告知故障且可运行模型时成功率 62%，只给权重时 4%。 | [论文](https://arxiv.org/abs/2612.04093) · [代码](https://github.com/HeartyHaven/Bench-DoReMi) |
 | 2026-10-09 | **MC-EvoBench** | Minecraft 能力链评测：重置世界、明确允许迁移的产物，并匹配来源经验对照；论文中的智能体未表现出稳定的相关经验迁移。 | [论文](https://arxiv.org/abs/2610.13829) · [代码与任务](https://github.com/xzw-ustc/mc-bench-open-source) |
 | 2026-08-20 | **AI4AI-Bench** | 在十个研究代码库中重新设计训练算法，提供四小时探索时间，并通过封闭重跑验证。 | [论文](https://arxiv.org/abs/2608.20318) · [代码](https://github.com/Einsia/AI4AI-Bench) |
