@@ -184,6 +184,7 @@
 
 | 日期 | 资源 | 评测重点 | 链接 |
 |---|---|---|---|
+| 2026-12-02 | **Bench-DoReMi** | 在不用梯度的条件下修改权重，修复 65 个有故障的图像、文本和表格模型，同时改变标注样例、工具和故障说明；告知故障且可运行模型时成功率 62%，只给权重时 4%。 | [论文](https://arxiv.org/abs/2612.04093) · [代码](https://github.com/HeartyHaven/Bench-DoReMi) |
 | 2026-10-09 | **MC-EvoBench** | Minecraft 能力链评测：重置世界、明确允许迁移的产物，并匹配来源经验对照；论文中的智能体未表现出稳定的相关经验迁移。 | [论文](https://arxiv.org/abs/2610.13829) · [代码与任务](https://github.com/xzw-ustc/mc-bench-open-source) |
 | 2026-08-20 | **AI4AI-Bench** | 在十个研究代码库中重新设计训练算法，提供四小时探索时间，并通过封闭重跑验证。 | [论文](https://arxiv.org/abs/2608.20318) · [代码](https://github.com/Einsia/AI4AI-Bench) |
 | 2026-08，报告 | **CurateBench** | 在固定训练方案下选择、合成和混合数据，检查同一个模型在数学、编码和工具使用上的变化。 | [报告](https://www.datologyai.com/blog/datasmith) |
