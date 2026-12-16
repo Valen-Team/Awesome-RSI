@@ -187,6 +187,7 @@
 |---|---|---|---|
 | 2026-12-11 | **RSI-Compass** | 可扩展的容器化评测框架，包含五个 AI 系统与科学发现任务族共 10 项成对的基础/近迁移任务，将内层模型或 harness 研究循环与隔离的外层演化循环解耦，在防泄漏控制下分层评测自主研究、自我改进与递归自我改进。 | [论文](https://arxiv.org/abs/2612.18769) · [代码](https://github.com/hypervolve-ai/rsi-compass) · [排行榜](https://hypervolve-ai.github.io/rsi-compass/) · [数据](https://huggingface.co/datasets/hypervolve-ai/rsi-compass-assets) |
 | 2026-12-02 | **Bench-DoReMi** | 在不用梯度的条件下修改权重，修复 65 个有故障的图像、文本和表格模型，同时改变标注样例、工具和故障说明；告知故障且可运行模型时成功率 62%，只给权重时 4%。 | [论文](https://arxiv.org/abs/2612.04093) · [代码](https://github.com/HeartyHaven/Bench-DoReMi) |
+| 2026-11-10 | **Continual-ARC** | 由三个 ARC-AGI 版本构建的终身任务流：任务在休眠间隔后以新实例重现，每个实例按所用反馈预算的比例计分。任务流结束后冻结学习者，测试记忆与泛化；基于 harness 的方法在未见任务上几乎没有提升，而基于权重的学习提升显著。 | [论文](https://arxiv.org/abs/2611.14505) · [代码](https://github.com/unifyai/continual-arc) · [排行榜](https://continual-arc.unify.ai/leaderboard) |
 | 2026-10-09 | **MC-EvoBench** | Minecraft 能力链评测：重置世界、明确允许迁移的产物，并匹配来源经验对照；论文中的智能体未表现出稳定的相关经验迁移。 | [论文](https://arxiv.org/abs/2610.13829) · [代码与任务](https://github.com/xzw-ustc/mc-bench-open-source) |
 | 2026-08-20 | **AI4AI-Bench** | 在十个研究代码库中重新设计训练算法，提供四小时探索时间，并通过封闭重跑验证。 | [论文](https://arxiv.org/abs/2608.20318) · [代码](https://github.com/Einsia/AI4AI-Bench) |
 | 2026-08，报告 | **CurateBench** | 在固定训练方案下选择、合成和混合数据，检查同一个模型在数学、编码和工具使用上的变化。 | [报告](https://www.datologyai.com/blog/datasmith) |
@@ -301,6 +302,7 @@
 
 | 公开进展 | 机构 | 技术方向 | 公开资源 |
 |---|---|---|---|
+| 2026-11-10，Continual-ARC 论文 | [**unify**](https://unify.ai) | 从经验中持续学习：每一次用户交互都会训练驱动智能体的模型。 | [Continual-ARC 论文](https://arxiv.org/abs/2611.14505) · [基准代码](https://github.com/unifyai/continual-arc) · [排行榜](https://continual-arc.unify.ai/leaderboard)。 |
 | 2026-10-09，Harness² 论文 | [**Google DeepMind / Google Research**](https://arxiv.org/abs/2610.14224) | 智能体 harness 适应、程序演化和算法发现。 | [Harness² 代码](https://github.com/google-research/harness2) · [AlphaEvolve 结果与产物](https://github.com/google-deepmind/alphaevolve_results) · [FunSearch 代码](https://github.com/google-deepmind/funsearch)。 |
 | 2026-09-17，SoL-Pi 论文 | [**NVIDIA / NVlabs 及合作者**](https://arxiv.org/abs/2609.20519) | 通过自动 harness 搜索，提高长期运行智能体的效率。 | [SoL-Pi 扩展](https://github.com/NVlabs/SoL-Pi) · [技术说明](https://nvlabs.github.io/SoL-Pi/)。 |
 | 2026-09-16，ScienceIDE 论文 | [**PhAI Labs 及合作者**](https://phai-labs.com/en/papers/sciencebuddy/) | 科研智能体的 harness 与模型学习，以及可执行科学环境。 | [ScienceBuddy 研究代码](https://github.com/Gen-Verse/ScienceBuddy) · [ScienceIDE](https://github.com/aitofound/ScienceIDE) · [PhAI-IDE 权重](https://huggingface.co/collections/AItonomy/scienceide-model-series)。 |
