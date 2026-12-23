@@ -67,6 +67,7 @@
 | 2026-10-15 | [MetaShare: Failure-Aware Collective Self-Improvement for Open-Ended Agents](https://arxiv.org/abs/2610.21887) | 跨智能体谱系共享成功与失败的修改及性能增减记录；审查器在不查看具体任务的情况下，补充尚未充分探索的策略类别。 | 📄 论文 |
 | 2026-10-09 | [Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224) | 在当前任务中提出并测试 harness 修改，再复用经验，更新面向后续任务的改进框架；模型权重保持不变。 | [💻 代码](https://github.com/google-research/harness2) |
 | 2026-09-29 | [SelfSearch: Reward-Free Search for Self-Improving Agents](https://arxiv.org/abs/2609.37968) | 利用早先自我修改的记录，调整指令、工具和执行流程；搜索期间不使用下游任务奖励。 | 📄 论文 |
+| 2026-09-28 | [AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530) | 编程智能体在冻结的图像生成模型与推理模型外改写 harness 代码；提供反馈的任务与筛选候选的任务相互分离，排名靠前的多个 harness 进入下一轮搜索。 | [💻 代码](https://github.com/KuOnoda/AutoRef) |
 | 2026-09-17 | [SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness](https://arxiv.org/abs/2609.20519) | 搜索降低 token 开销的 harness 修改；发布的 Pi 扩展实现了筛选出的工具执行、观测处理、上下文管理和委托阅读机制。 | [💻 代码](https://github.com/NVlabs/SoL-Pi) |
 | 2026-08-25 | [Metaⁿ: Recursive Self-Improvement through Emergent Depth](https://arxiv.org/abs/2608.24735) | 反复应用固定的元操作，从代码和轨迹中构建多层可执行的改进机制。 | [💻 代码](https://github.com/minnesotanlp/meta-n) |
 | 2026-08-07 | [Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution](https://arxiv.org/abs/2608.07645) | 通过跨任务比较和跨谱系组合，演化编码智能体。 | [💻 代码](https://github.com/RealLcz/MGM) |
